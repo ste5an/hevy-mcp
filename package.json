@@ -1,0 +1,30 @@
+{
+  "name": "@ste5an/hevy-mcp",
+  "version": "0.1.0",
+  "description": "Hevy MCP server on the official Hevy API: workouts, exercise progress, PRs and body measurements for your AI assistant",
+  "type": "module",
+  "bin": { "hevy-mcp": "./build/cli.js" },
+  "files": ["build"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node build/cli.js serve",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": ["hevy", "mcp", "model-context-protocol", "fitness", "strength-training", "claude"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsup": "^8.5.1",
+    "typescript": "^5.7.3",
+    "vitest": "^4.0.18"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/ste5an/hevy-mcp.git" },
+  "author": "Stepan Papazian",
+  "engines": { "node": ">=20" }
+}
